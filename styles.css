@@ -62,3 +62,6 @@
 :root{--accent:#176b55;--ink:#20332d;--muted:#66776f;--line:#e0e8e3;--soft:#f3f6f4}
 .wordmark{color:#234d3e}.wordmark span,h1>span{color:#ad8545}.intro-lead em,.venue{color:var(--accent)}.nav a.active,.filters button.selected{color:#176b55;background:#e7f1eb}.nav a.active>span{color:#5f927a}.paper-links a,.paper-links button,.project-links{color:#376d58}.project-heading .repo-stars{color:#846c3e}
 .paper-media.opensora .media-art{aspect-ratio:16/9;padding:0}
+
+.paper-links .no-link{display:flex;align-items:center;font-size:11px;min-height:26px;color:var(--accent);font-weight:600}h3 .no-link{color:inherit}
+@media(max-width:600px){.paper-links .no-link{font-size:12px;min-height:30px}}

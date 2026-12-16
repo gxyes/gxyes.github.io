@@ -114,13 +114,13 @@ window.SITE_CONTENT = {
       "video": {
         "type": "file",
         "src": "assets/feedback.mp4",
-        "external": "https://lorenzo-0-0.github.io/Feedback_World_Model/static/videos/overview.mp4"
+        "external": "https://lorenzo-0-0.github.io/Feedback_World_Model/"
       },
       "links": {
         "Paper": "https://arxiv.org/abs/2605.15705",
         "Code": "https://github.com/Lorenzo-0-0/Feedback_World_Model",
         "Project": "https://lorenzo-0-0.github.io/Feedback_World_Model/",
-        "Video": "https://lorenzo-0-0.github.io/Feedback_World_Model/static/videos/overview.mp4"
+        "Video": "assets/feedback.mp4"
       },
       "bibtex": "@misc{feedback2026,\n  title={Feedback World Model Enables Precise Guidance of Diffusion Policy},\n  author={An, Tuo and Jia, Jindou and Li, Gen and Li, Jingliang and Zhou, Chuhao and Liu, Pengfei and Lyu, Bofan and Bai, Jiaqi and Guo, Xinying and Li, Geng and Yang, Jianfei},\n  year={2026},\n  eprint={2605.15705},\n  archivePrefix={arXiv}\n}",
       "authorNote": "* Equal contribution.",
@@ -213,6 +213,24 @@ window.SITE_CONTENT = {
       "bibtex": "@misc{omega02026,\n  title={{$\\omega$}-0: A Latent Predictive World Action Model for Concurrent Humanoid Loco-Manipulation},\n  author={Li, Zhe and Zhang, Zhenzhe and Wei, Yangyang and Zhang, Wenjie and Yuan, Xichen and Zhi, Peiyuan and Li, Gen and Guo, Xinying and Gao, Fengjie and Yang, Jianfei and Zhang, Shanghang},\n  year={2026},\n  eprint={2608.06375},\n  archivePrefix={arXiv}\n}",
       "authorNote": "* Equal contribution.",
       "figure": "assets/omega0.png"
+    },
+    {
+      "id": "roboforge",
+      "name": "RoboForge",
+      "year": 2026,
+      "venue": "Preprint",
+      "topic": "Robot learning",
+      "title": "RoboForge: Cross-space Motion Refinement for Physically Executable Humanoid Whole-body Tracking",
+      "summary": "Repairing human motion references so that humanoid robots can physically execute them.",
+      "authors": "Xichen Yuan*, Zhe Li*, Zhenzhe Zhang*, Yangyang Wei, Xinying Guo, Shanghang Zhang, Jianfei Yang",
+      "image": "assets/roboforge.jpg",
+      "video": null,
+      "links": {
+        "Paper": "https://arxiv.org/abs/2603.17927"
+      },
+      "bibtex": "@misc{roboforge2026,\n  title={RoboForge: Cross-space Motion Refinement for Physically Executable Humanoid Whole-body Tracking},\n  author={Yuan, Xichen and Li, Zhe and Zhang, Zhenzhe and Wei, Yangyang and Guo, Xinying and Zhang, Shanghang and Yang, Jianfei},\n  year={2026},\n  eprint={2603.17927},\n  archivePrefix={arXiv}\n}",
+      "authorNote": "* Equal contribution.",
+      "figure": "assets/roboforge-figure.jpg"
     },
     {
       "id": "opensora",
@@ -446,9 +464,33 @@ window.SITE_CONTENT = {
   "news": [
     {
       "date": "2026",
+      "type": "NeurIPS",
+      "text": "Feedback World Model accepted to NeurIPS 2026.",
+      "url": "https://arxiv.org/abs/2605.15705"
+    },
+    {
+      "date": "OCT 2026",
+      "type": "Preprint",
+      "text": "Δ Flow Matching for Robot Foundation Models.",
+      "url": "https://arxiv.org/abs/2610.15794"
+    },
+    {
+      "date": "OCT 2026",
+      "type": "Preprint",
+      "text": "Frequency-disentangled motion generation beyond fixed temporal grids.",
+      "url": "https://arxiv.org/abs/2610.03012"
+    },
+    {
+      "date": "2026",
       "type": "CoRL",
       "text": "Chameleon accepted to CoRL 2026. Project lead and co-first author.",
       "url": "https://arxiv.org/abs/2603.24576"
+    },
+    {
+      "date": "2026",
+      "type": "RSS",
+      "text": "Action-to-Action Flow Matching accepted to RSS 2026.",
+      "url": "https://arxiv.org/abs/2602.07322"
     },
     {
       "date": "2026",

@@ -26,7 +26,7 @@
     el.href = el.dataset.social === 'email' ? `mailto:${data.profile.email}` : data.profile[el.dataset.social];
     if (el.dataset.social !== 'email') { el.target = '_blank'; el.rel = 'noopener noreferrer'; }
   });
-  const external = (url, label, className = '') => `<a href="${escape(url)}" target="_blank" rel="noopener noreferrer" class="${className}">${label}</a>`;
+  const external = (url, label, className = '') => !url ? `<span class="no-link">${label}</span>` : `<a href="${escape(url)}" target="_blank" rel="noopener noreferrer" class="${className}">${label}</a>`;
   const previewArt = paper => {
     const alt = `${paper.name || paper.title} research preview`;
     if (paper.previewImages) return `<span class="preview-gallery">${paper.previewImages.map(src => `<img src="${escape(src)}" alt="${escape(alt)}" loading="lazy">`).join('')}</span>`;
@@ -107,7 +107,7 @@
       const image = document.createElement('img'); image.src = paper.figure || paper.image; image.alt = `${paper.name || paper.title} research figure`; player.append(image);
     } else if (paper.video.type === 'file') {
       const video = document.createElement('video');
-      video.controls = true; video.playsInline = true; video.loop = !!paper.video.loop; video.muted = !!paper.video.loop; video.preload = 'metadata'; video.poster = paper.image;
+      video.controls = true; video.playsInline = true; video.loop = !!paper.video.loop; video.muted = !!paper.video.loop; video.preload = 'metadata'; video.poster = paper.video.poster || paper.image;
       video.src = paper.video.src;
       video.addEventListener('error', () => { if (!video.isConnected) return; player.innerHTML = '<p class="media-error">This video could not be loaded. You can watch it on the original project page below.</p>'; });
       player.append(video);
