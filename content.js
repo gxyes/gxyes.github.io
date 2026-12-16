@@ -17,6 +17,30 @@ window.SITE_CONTENT = {
   },
   "papers": [
     {
+      "id": "memento",
+      "name": "Memento",
+      "year": 2026,
+      "venue": "Preprint",
+      "topic": "Robot learning",
+      "title": "Memento: Separating the Object from the Moment in Deformable Digital Twins",
+      "summary": "A digital twin that learns a deformable object once and takes the moment anew in every interaction.",
+      "authors": "Xinying Guo*, Yuhang Han*, Ying Sun, Jianfei Yang",
+      "image": "assets/memento.jpg",
+      "links": {
+        "Paper": "",
+        "Code": "https://github.com/gxyes/memento",
+        "Project": "https://gxyes.github.io/memento"
+      },
+      "bibtex": "@misc{guo2026memento,\n  title={Memento: Separating the Object from the Moment in Deformable Digital Twins},\n  author={Guo, Xinying and Han, Yuhang and Sun, Ying and Yang, Jianfei},\n  year={2026},\n  url={https://gxyes.github.io/memento}\n}",
+      "authorship": {
+        "role": "co-first",
+        "alphabetical": false,
+        "projectLead": false
+      },
+      "authorNote": "* Equal contribution.",
+      "figure": "assets/memento.jpg"
+    },
+    {
       "id": "chameleon",
       "name": "Chameleon",
       "year": 2026,
@@ -462,6 +486,12 @@ window.SITE_CONTENT = {
     }
   ],
   "news": [
+    {
+      "date": "DEC 2026",
+      "type": "Preprint",
+      "text": "Memento: separating the object from the moment in deformable digital twins.",
+      "url": "https://gxyes.github.io/memento"
+    },
     {
       "date": "2026",
       "type": "NeurIPS",
