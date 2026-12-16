@@ -35,7 +35,8 @@ window.SITE_CONTENT = {
       "links": {
         "Paper": "",
         "Code": "https://github.com/gxyes/memento",
-        "Project": "https://gxyes.github.io/memento"
+        "Project": "https://gxyes.github.io/memento",
+        "Video": "https://gxyes.github.io/memento/media/overview.mp4"
       },
       "bibtex": "@misc{guo2026memento,\n  title={Memento: Separating the Object from the Moment in Deformable Digital Twins},\n  author={Guo, Xinying and Han, Yuhang and Sun, Ying and Yang, Jianfei},\n  year={2026},\n  url={https://gxyes.github.io/memento}\n}",
       "authorship": {
