@@ -26,6 +26,12 @@ window.SITE_CONTENT = {
       "summary": "A digital twin that learns a deformable object once and takes the moment anew in every interaction.",
       "authors": "Xinying Guo*, Yuhang Han*, Ying Sun, Jianfei Yang",
       "image": "assets/memento.jpg",
+      "video": {
+        "type": "file",
+        "src": "https://gxyes.github.io/memento/media/overview.mp4",
+        "poster": "assets/memento-poster.jpg",
+        "external": "https://gxyes.github.io/memento"
+      },
       "links": {
         "Paper": "",
         "Code": "https://github.com/gxyes/memento",
