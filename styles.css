@@ -92,7 +92,8 @@ footer {
 .visitor-stats summary::-webkit-details-marker {display: none;}
 .visitor-stats summary:hover,
 .visitor-stats summary:focus-visible {color: var(--accent);}
-.visitor-count {font-variant-numeric: tabular-nums;}
+.visitor-tally {display: flex; align-items: center; gap: 3px;}
+.visitor-count {height: 13px; width: auto; filter: saturate(.45); opacity: .78;}
 .visitor-label::before {
   content: "·";
   margin-right: 8px;
@@ -130,4 +131,3 @@ footer {
 .visitor-map img {filter: saturate(.45);}
 .visitor-map figcaption a:hover,
 .visitor-map figcaption a:focus-visible {text-decoration: underline;}
-.visitor-status {margin: 0; line-height: 1.6;}
