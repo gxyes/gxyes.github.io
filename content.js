@@ -23,10 +23,9 @@ window.SITE_CONTENT = {
       "venue": "Preprint",
       "topic": "Robot learning",
       "title": "Memento: Separating the Object from the Moment in Deformable Digital Twins",
-<<<<<<< HEAD
-      "summary": "A digital twin that learns a deformable object once and takes the moment anew in every interaction.",
+      "summary": "A deformable digital twin that separates lasting object properties from each interaction’s transient state, improving simulation and real-robot planning.",
       "authors": "Xinying Guo*, Yuhang Han*, Ying Sun, Jianfei Yang",
-      "image": "assets/memento.jpg",
+      "image": "assets/memento-teaser.png",
       "video": {
         "type": "file",
         "src": "https://gxyes.github.io/memento/media/overview.mp4",
@@ -34,38 +33,19 @@ window.SITE_CONTENT = {
         "external": "https://gxyes.github.io/memento"
       },
       "links": {
-        "Paper": "",
-        "Code": "https://github.com/gxyes/memento",
-        "Project": "https://gxyes.github.io/memento",
-        "Video": "https://gxyes.github.io/memento/media/overview.mp4"
-      },
-      "bibtex": "@misc{guo2026memento,\n  title={Memento: Separating the Object from the Moment in Deformable Digital Twins},\n  author={Guo, Xinying and Han, Yuhang and Sun, Ying and Yang, Jianfei},\n  year={2026},\n  url={https://gxyes.github.io/memento}\n}",
-      "authorship": {
-        "role": "co-first",
-        "alphabetical": false,
-        "projectLead": false
-      },
-      "authorNote": "* Equal contribution.",
-      "figure": "assets/memento.jpg"
-=======
-      "summary": "Separating an object’s lasting material and appearance from the transient deformation and contact in each interaction, then using the learned twin as a robot world model.",
-      "authors": "Xinying Guo*, Yuhang Han*, Ying Sun, Jianfei Yang",
-      "image": "assets/memento-teaser.png",
-      "video": null,
-      "links": {
         "Paper": "https://arxiv.org/abs/2612.29875",
         "Code": "https://github.com/gxyes/memento",
-        "Project": "https://gxyes.github.io/memento/"
+        "Project": "https://gxyes.github.io/memento/",
+        "Video": "https://gxyes.github.io/memento/media/overview.mp4"
       },
+      "bibtex": "@misc{guo2026memento,\n  title={Memento: Separating the Object from the Moment in Deformable Digital Twins},\n  author={Guo, Xinying and Han, Yuhang and Sun, Ying and Yang, Jianfei},\n  year={2026},\n  eprint={2612.29875},\n  archivePrefix={arXiv},\n  primaryClass={cs.RO},\n  url={https://arxiv.org/abs/2612.29875}\n}",
       "authorship": {
         "role": "co-first",
         "alphabetical": true,
         "projectLead": false
       },
       "authorNote": "* Equal contribution; co-first authors listed alphabetically.",
-      "figure": "assets/memento-teaser.png",
-      "bibtex": "@misc{guo2026memento,\n  title={Memento: Separating the Object from the Moment in Deformable Digital Twins},\n  author={Guo, Xinying and Han, Yuhang and Sun, Ying and Yang, Jianfei},\n  year={2026},\n  eprint={2612.29875},\n  archivePrefix={arXiv},\n  primaryClass={cs.RO},\n  url={https://arxiv.org/abs/2612.29875}\n}"
->>>>>>> 55b0251 (Add Memento preprint to publications)
+      "figure": "assets/memento-teaser.png"
     },
     {
       "id": "chameleon",
@@ -536,12 +516,6 @@ window.SITE_CONTENT = {
       "type": "Preprint",
       "text": "Frequency-disentangled motion generation beyond fixed temporal grids.",
       "url": "https://arxiv.org/abs/2610.03012"
-    },
-    {
-      "date": "2026",
-      "type": "arXiv",
-      "text": "Memento: Separating the Object from the Moment in Deformable Digital Twins is now on arXiv.",
-      "url": "https://arxiv.org/abs/2612.29875"
     },
     {
       "date": "2026",
