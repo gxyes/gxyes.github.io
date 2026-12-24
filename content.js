@@ -35,7 +35,7 @@ window.SITE_CONTENT = {
         "alphabetical": false,
         "projectLead": false
       },
-      "authorNote": "* Equal contribution; three co-first authors.",
+      "authorNote": "* Equal contribution.",
       "figure": "assets/codemotion-teaser.png",
       "bibtex": "@misc{kim2026codemotion,\n  title={CodeMotion: Agentic, Teleop-Free Humanoid Loco-Manipulation Data Generation with Human Motion Priors},\n  author={Kim, Hyun Bin and Guo, Xinying and Li, Zhe and Yuan, Xichen and Zhang, Zhenzhe and Han, Peitong and Tan, Cheston and Yang, Jianfei},\n  year={2026},\n  eprint={2612.32134},\n  archivePrefix={arXiv},\n  primaryClass={cs.RO},\n  url={https://arxiv.org/abs/2612.32134}\n}"
     },
