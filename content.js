@@ -17,6 +17,29 @@ window.SITE_CONTENT = {
   },
   "papers": [
     {
+      "id": "codemotion",
+      "name": "CodeMotion",
+      "year": 2026,
+      "venue": "Preprint",
+      "topic": "Robot learning",
+      "title": "CodeMotion: Agentic, Teleop-Free Humanoid Loco-Manipulation Data Generation with Human Motion Priors",
+      "summary": "An LLM coding agent decomposes humanoid tasks, searches for robust contacts, and composes human-motion priors into executable programs that generate training data without teleoperation.",
+      "authors": "Hyun Bin Kim*, Xinying Guo*, Zhe Li*, Xichen Yuan, Zhenzhe Zhang, Peitong Han, Cheston Tan, Jianfei Yang",
+      "image": "assets/codemotion-teaser.png",
+      "video": null,
+      "links": {
+        "Paper": "https://arxiv.org/abs/2612.32134"
+      },
+      "authorship": {
+        "role": "co-first",
+        "alphabetical": false,
+        "projectLead": false
+      },
+      "authorNote": "* Equal contribution; three co-first authors.",
+      "figure": "assets/codemotion-teaser.png",
+      "bibtex": "@misc{kim2026codemotion,\n  title={CodeMotion: Agentic, Teleop-Free Humanoid Loco-Manipulation Data Generation with Human Motion Priors},\n  author={Kim, Hyun Bin and Guo, Xinying and Li, Zhe and Yuan, Xichen and Zhang, Zhenzhe and Han, Peitong and Tan, Cheston and Yang, Jianfei},\n  year={2026},\n  eprint={2612.32134},\n  archivePrefix={arXiv},\n  primaryClass={cs.RO},\n  url={https://arxiv.org/abs/2612.32134}\n}"
+    },
+    {
       "id": "memento",
       "name": "Memento",
       "year": 2026,
@@ -493,6 +516,12 @@ window.SITE_CONTENT = {
     }
   ],
   "news": [
+    {
+      "date": "2026",
+      "type": "arXiv",
+      "text": "CodeMotion: Agentic, Teleop-Free Humanoid Loco-Manipulation Data Generation with Human Motion Priors is now on arXiv.",
+      "url": "https://arxiv.org/abs/2612.32134"
+    },
     {
       "date": "DEC 2026",
       "type": "Preprint",
